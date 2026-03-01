@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Producer/Producer.csproj" />
+    <Project Path="src/StreamProcessor/StreamProcessor.csproj" />
+  </Folder>
+</Solution>
